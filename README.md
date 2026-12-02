@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:*YUVAN SHANKAR RAM K R * | | **Reg. No.:*26017383 * | |
+| Name: YUVAN SHANKAR RAM K R  | | Reg. No.: 26017383  | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:*BE-CSE * | |
+| Date: 02-12-2026 | | Batch / Section: BE-CSE  | |
 
 ---
 
