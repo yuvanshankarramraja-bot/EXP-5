@@ -2,7 +2,7 @@
 
 | Name: YUVAN SHANKAR RAM K R  | | Reg. No.: 26017383  | |
 |---|---|---|---|
-| Date: 02-12-2026 | | Batch / Section:26ODJ121 | |
+| Date: 18-11-2026 | | Batch / Section:26ODJ121 | |
 
 ---
 
